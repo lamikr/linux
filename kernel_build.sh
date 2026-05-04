@@ -3,7 +3,7 @@
 
 #OPT_JCPU=-j16
 OPT_JCPU="-j$(( $(nproc) - 4 ))"
-KERNEL_VERSION_SHORT=6_19
+KERNEL_VERSION_SHORT=7_01
 OPT_BDIR=../b_${KERNEL_VERSION_SHORT}
 
 if [ ! -e $OPT_BDIR/.config ]; then
